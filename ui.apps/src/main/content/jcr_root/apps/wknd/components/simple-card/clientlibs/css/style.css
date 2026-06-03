@@ -1,0 +1,21 @@
+.simple-card {
+    border: 2px solid #333;
+    padding: 16px;
+    background: #f5f5f5;
+    border-radius: 8px;
+    max-width: 320px;
+}
+
+.simple-card__title {
+    color: #1a1a1a;
+    margin-bottom: 12px;
+}
+
+.simple-card__button {
+    padding: 8px 12px;
+    background: #0073e6;
+    color: #fff;
+    border: 0;
+    border-radius: 4px;
+    cursor: pointer;
+}

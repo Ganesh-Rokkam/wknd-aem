@@ -1,0 +1,34 @@
+<sly data-sly-use.model="com.adobe.aem.guides.wknd.core.models.GamesListModel"/>
+
+<div class="games-list-component"
+     data-brand-id="${model.brandId}"
+     data-game-id="${model.firstGameId}">
+    <h2>Games List Component</h2>
+
+    <p>Brand ID: ${model.brandId}</p>
+
+    <div data-sly-test="${model.hasGame}">
+        <p><strong>Engine:</strong> ${model.engine}</p>
+
+        <ul data-sly-list.version="${model.versions}">
+            <li>
+                <strong>Version Name:</strong> ${version.versionName}<br/>
+                <strong>Location:</strong> ${version.location}
+            </li>
+        </ul>
+    </div>
+
+    <p data-sly-test="${!model.hasGame}">
+        No game found for this brand ID.
+    </p>
+
+    <hr/>
+
+    <div class="games-servlet-result">
+        Servlet response will load here...
+    </div>
+
+    <div class="games-servlet-scheduler-result">
+        Servlet Scheduler response will load here...
+    </div>
+</div>
